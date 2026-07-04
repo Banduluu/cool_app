@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707813358336",
+    "project_id": "cool-app-20c5a",
+    "storage_bucket": "cool-app-20c5a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707813358336:android:78397a9f492aab5e2611e5",
+        "android_client_info": {
+          "package_name": "com.example.cool"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAclonZ8wzk1uwPinaoP0Q9ZFikLjjNco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
